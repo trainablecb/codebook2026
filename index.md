@@ -34,16 +34,14 @@ permalink: /
   @media (max-width: 720px) { audio { width: 140px; } }
 
   .samples-desc {
-  font-size: 1.2rem;   /* 설명만 크게 */
-  color: #333;
-  line-height: 1.55;
+    font-size: 1.2rem;   /* 설명만 크게 */
+    color: #333;
+    line-height: 1.55;
   }
 </style>
 
-
-
 <div class="hero">
-  <h1>ADAPTIVE VECTOR QUANTIZATION FOR IMPROVED CONTENT PRESERVATION<br/>IN MULTILINGUAL VOICE CONVERSION</h1>
+  <h1>From Static to Trainable VQ: Improving Content Preservation in Voice Conversion</h1>
   <p class="sub">Submitted to EUSIPCO 2026</p>
   <p class="authors">Hyomin Kim, Seyun Um, Soojoong Hwang, Sungwoong Hwang, and Hong-Goo Kang</p>
 </div>
@@ -51,14 +49,13 @@ permalink: /
 <div>
   <div class="section-title">Proposed Method</div>
   <div class="figure">
-    <img src="/assets/image/archi.png" alt="Proposed Method Architecture">
+    <img src="{{ '/assets/image/archi.png' | relative_url }}" alt="Proposed Method Architecture">
   </div>
 </div>
 
 <div>
   <div class="abstract">
-   In voice conversion (VC), disentangling linguistic content and speaker style representations from input waveforms remains a fundamental challenge. Recent neural VC approaches typically extract content-related features using pre-trained self-supervised learning (SSL) models, followed by a $k$-means-based vector quantization (VQ) scheme. While this pipeline achieves competitive performance, it often leads to suboptimal content preservation, particularly for languages with complex phoneme inventories. In this work, we investigate the effectiveness of incorporating a \textit{trainable} VQ codebook for content representation across different VC architectures under language-diverse evaluation settings. Unlike static $k$-means clustering, which produces a fixed codebook prior to VC training, the proposed codebook is trainable and co-adapts with the VC model during training by following the evolving feature distribution used for conversion, resulting in more discriminative and stable content representations.
-   Experimental results on multiple datasets, spanning two different languages, demonstrate the superiority of the proposed approach over conventional $k$-means-based VQ methods. 
+    In voice conversion (VC), disentangling linguistic content and speaker style representations from input waveforms remains a fundamental challenge. Recent neural VC approaches typically extract content-related features using pre-trained self-supervised learning (SSL) models, followed by a k-means-based vector quantization (VQ) scheme. While this pipeline achieves competitive performance, it often leads to suboptimal content preservation, particularly for languages with complex phoneme inventories. In this work, we investigate the effectiveness of incorporating a trainable VQ codebook for content representation across different VC architectures under language-diverse evaluation settings. Unlike static k-means clustering, which yields a fixed codebook prior to VC training, the proposed codebook is jointly optimized with the VC model throughout training, co-adapting to evolving feature distributions and producing more discriminative and stable content representations. Experimental results on multiple datasets, spanning two different languages, demonstrate the superiority of the proposed approach over conventional k-means-based VQ methods.
   </div>
 </div>
 
@@ -69,8 +66,6 @@ permalink: /
     Our trainable codebook yields higher intelligibility and more natural speech.
   </div>
 </div>
-
-
 
 ## Baseline 1: StyleBook
 
@@ -107,42 +102,42 @@ permalink: /
   <tbody>
     <tr>
       <td rowspan="3">English</td>
-      <td><audio controls src="/assets/audio/stylebook/eng_source/8463_294828_000038_000000.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/eng_target/1995_10.0sec_3.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/kmeans/eng/8463_294828_000038_000000_1995_10.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/learn/eng/8463_294828_000038_000000_1995_10.wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/eng_source/8463_294828_000038_000000.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/eng_target/1995_10.0sec_3.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/kmeans/eng/8463_294828_000038_000000_1995_10.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/learn/eng/8463_294828_000038_000000_1995_10.wav' | relative_url }}" type="audio/wav"></audio></td>
     </tr>
     <tr>
-      <td><audio controls src="/assets/audio/stylebook/eng_source/8463_294828_000049_000000.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/eng_target/1995_10.0sec_0.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/kmeans/eng/8463_294828_000049_000000_1995_10.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/learn/eng/8463_294828_000049_000000_1995_10.wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/eng_source/8463_294828_000049_000000.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/eng_target/1995_10.0sec_0.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/kmeans/eng/8463_294828_000049_000000_1995_10.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/learn/eng/8463_294828_000049_000000_1995_10.wav' | relative_url }}" type="audio/wav"></audio></td>
     </tr>
     <tr>
-      <td><audio controls src="/assets/audio/stylebook/eng_source/8463_294828_000054_000000.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/eng_target/1995_10.0sec_1.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/kmeans/eng/8463_294828_000054_000000_1995_10.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/learn/eng/8463_294828_000054_000000_1995_10.wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/eng_source/8463_294828_000054_000000.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/eng_target/1995_10.0sec_1.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/kmeans/eng/8463_294828_000054_000000_1995_10.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/learn/eng/8463_294828_000054_000000_1995_10.wav' | relative_url }}" type="audio/wav"></audio></td>
     </tr>
 
     <tr>
       <td rowspan="3">Korean</td>
-      <td><audio controls src="/assets/audio/stylebook/kor_source/F1_Novel1_2208.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/kor_target/M6_10.0sec_19.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/kmeans/kor/F1_Novel1_2208_M6_10.0sec_19_2cd85448.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/learn/kor/F1_Novel1_2208_M6_10.0sec_19_2cd85448.wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/kor_source/F1_Novel1_2208.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/kor_target/M6_10.0sec_19.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/kmeans/kor/F1_Novel1_2208_M6_10.0sec_19_2cd85448.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/learn/kor/F1_Novel1_2208_M6_10.0sec_19_2cd85448.wav' | relative_url }}" type="audio/wav"></audio></td>
     </tr>
     <tr>
-      <td><audio controls src="/assets/audio/stylebook/kor_source/F2_FairyTale1_298.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/kor_target/F3_10.0sec_2.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/kmeans/kor/F2_FairyTale1_298_F3_10.0sec_2_64d0f151.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/learn/kor/F2_FairyTale1_298_F3_10.0sec_2_64d0f151.wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/kor_source/F2_FairyTale1_298.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/kor_target/F3_10.0sec_2.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/kmeans/kor/F2_FairyTale1_298_F3_10.0sec_2_64d0f151.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/learn/kor/F2_FairyTale1_298_F3_10.0sec_2_64d0f151.wav' | relative_url }}" type="audio/wav"></audio></td>
     </tr>
     <tr>
-      <td><audio controls src="/assets/audio/stylebook/kor_source/M6_FairyTale2_1873.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/kor_target/F5_10.0sec_17.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/kmeans/kor/M6_FairyTale2_1873_F5_10.wav"></audio></td>
-      <td><audio controls src="/assets/audio/stylebook/learn/kor/M6_FairyTale2_1873_F5_10.0sec_17_30861900.wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/kor_source/M6_FairyTale2_1873.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/kor_target/F5_10.0sec_17.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/kmeans/kor/M6_FairyTale2_1873_F5_10.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/stylebook/learn/kor/M6_FairyTale2_1873_F5_10.0sec_17_30861900.wav' | relative_url }}" type="audio/wav"></audio></td>
     </tr>
   </tbody>
 </table>
@@ -163,44 +158,43 @@ permalink: /
     <!-- English Samples -->
     <tr>
       <td rowspan="3">English</td>
-      <td><audio controls src="/assets/audio/sefvc/eng_source/237_126133_000019_000000.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/eng_target/3570_10.0sec_2.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/kmeans/eng/237_126133_000019_000000_3570_10.0sec_2_d23f299c.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/learn/eng/237_126133_000019_000000_3570_10.0sec_2_d23f299c.wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/eng_source/237_126133_000019_000000.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/eng_target/3570_10.0sec_2.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/kmeans/eng/237_126133_000019_000000_3570_10.0sec_2_d23f299c.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/learn/eng/237_126133_000019_000000_3570_10.0sec_2_d23f299c.wav' | relative_url }}" type="audio/wav"></audio></td>
     </tr>
     <tr>
-      <td><audio controls src="/assets/audio/sefvc/eng_source/237_134493_000008_000006.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/eng_target/7127_10.0sec_18.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/kmeans/eng/237_134493_000008_000006_7127_10.0sec_18_c45262ed.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/learn/eng/237_134493_000008_000006_7127_10.0sec_18_c45262ed.wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/eng_source/237_134493_000008_000006.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/eng_target/7127_10.0sec_18.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/kmeans/eng/237_134493_000008_000006_7127_10.0sec_18_c45262ed.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/learn/eng/237_134493_000008_000006_7127_10.0sec_18_c45262ed.wav' | relative_url }}" type="audio/wav"></audio></td>
     </tr>
     <tr>
-      <td><audio controls src="/assets/audio/sefvc/eng_source/4970_29095_000012_000000.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/eng_target/8463_10.0sec_8.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/kmeans/eng/4970_29095_000012_000000_8463_10.0sec_8_682ebdb1.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/learn/eng/4970_29095_000012_000000_8463_10.0sec_8_682ebdb1.wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/eng_source/4970_29095_000012_000000.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/eng_target/8463_10.0sec_8.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/kmeans/eng/4970_29095_000012_000000_8463_10.0sec_8_682ebdb1.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/learn/eng/4970_29095_000012_000000_8463_10.0sec_8_682ebdb1.wav' | relative_url }}" type="audio/wav"></audio></td>
     </tr>
 
     <!-- Korean Samples -->
     <tr>
       <td rowspan="3">Korean</td>
-      <td><audio controls src="/assets/audio/sefvc/kor_source/F2_SelfHelp1_1627.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/kor_target/M1_10.0sec_16.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/kmeans/kor/F2_SelfHelp1_1627_M1_10.0sec_16_37849a2f.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/learn/kor/F2_SelfHelp1_1627_M1_10.0sec_16_37849a2f.wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/kor_source/F2_SelfHelp1_1627.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/kor_target/M1_10.0sec_16.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/kmeans/kor/F2_SelfHelp1_1627_M1_10.0sec_16_37849a2f.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/learn/kor/F2_SelfHelp1_1627_M1_10.0sec_16_37849a2f.wav' | relative_url }}" type="audio/wav"></audio></td>
     </tr>
     <tr>
-      <td><audio controls src="/assets/audio/sefvc/kor_source/F1_SelfHelp1_1420.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/kor_target/M5_10.0sec_13.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/kmeans/kor/F1_SelfHelp1_1420_M5_10.0sec_13_73bb8f38.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/learn/kor/F1_SelfHelp1_1420_M5_10.0sec_13_73bb8f38.wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/kor_source/F1_SelfHelp1_1420.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/kor_target/M5_10.0sec_13.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/kmeans/kor/F1_SelfHelp1_1420_M5_10.0sec_13_73bb8f38.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/learn/kor/F1_SelfHelp1_1420_M5_10.0sec_13_73bb8f38.wav' | relative_url }}" type="audio/wav"></audio></td>
     </tr>
     <tr>
-      <td><audio controls src="/assets/audio/sefvc/kor_source/F1_SelfHelp2_1529.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/kor_target/M5_10.0sec_14.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/kmeans/kor/F1_SelfHelp2_1529_M5_10.0sec_14_c0cf77df.wav"></audio></td>
-      <td><audio controls src="/assets/audio/sefvc/learn/kor/F1_SelfHelp2_1529_M5_10.0sec_14_c0cf77df.wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/kor_source/F1_SelfHelp2_1529.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/kor_target/M5_10.0sec_14.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/kmeans/kor/F1_SelfHelp2_1529_M5_10.0sec_14_c0cf77df.wav' | relative_url }}" type="audio/wav"></audio></td>
+      <td><audio controls preload="none"><source src="{{ '/assets/audio/sefvc/learn/kor/F1_SelfHelp2_1529_M5_10.0sec_14_c0cf77df.wav' | relative_url }}" type="audio/wav"></audio></td>
     </tr>
   </tbody>
 </table>
-
