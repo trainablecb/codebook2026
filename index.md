@@ -42,7 +42,7 @@ permalink: /
 
 <div class="hero">
   <h1>From Static to Trainable VQ: Improving Content Preservation in Voice Conversion</h1>
-  <p class="sub">Submitted to EUSIPCO 2026</p>
+  <p class="sub">Submitted to APSIPA 2026</p>
   <p class="authors">Hyomin Kim, Seyun Um, Soojoong Hwang, Sungwoong Hwang, and Hong-Goo Kang</p>
 </div>
 
