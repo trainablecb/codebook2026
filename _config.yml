@@ -11,10 +11,10 @@
 # highlighter: rouge
 
 title: "From Static to Trainable VQ: Improving Content Preservation in Voice Conversion"
-description: "EUSIPCO 2026 – Demo Page"
+description: "APSIPA 2026 – Demo Page"
 
 url: "https://trainablecb.github.io"
-baseurl: "/eusipco2026trainablecb"
+baseurl: "/codebook2026"
 
 remote_theme: "poole/hyde"
 plugins:
